@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://woodzdandelion-hub.github.io/vat-calculator/sitemap.xml
